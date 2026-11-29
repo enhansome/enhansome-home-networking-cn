@@ -73,10 +73,10 @@
                     "language": "Go",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-10T09:44:59Z",
-                    "open_issues": 57,
+                    "open_issues": 55,
                     "owner": "fatedier",
                     "repo": "frp",
-                    "stars": 110843,
+                    "stars": 110859,
                     "topics": [
                       "expose",
                       "firewall",
@@ -226,7 +226,7 @@
                     "open_issues": 82,
                     "owner": "Asuswrt-Merlin",
                     "repo": "asuswrt-merlin.legacy",
-                    "stars": 6747,
+                    "stars": 6746,
                     "topics": [
                       "asus-routers",
                       "asuswrt-merlin",
@@ -432,7 +432,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:22:41.928Z",
+    "last_updated": "2026-11-29T14:25:40.214Z",
     "original_repository_info": {
       "archived": false,
       "description": "家庭网络知识整理",
