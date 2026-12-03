@@ -76,7 +76,7 @@
                     "open_issues": 49,
                     "owner": "fatedier",
                     "repo": "frp",
-                    "stars": 110928,
+                    "stars": 110959,
                     "topics": [
                       "expose",
                       "firewall",
@@ -108,7 +108,7 @@
                     "open_issues": 525,
                     "owner": "ehang-io",
                     "repo": "nps",
-                    "stars": 34261,
+                    "stars": 34258,
                     "topics": [
                       "dns",
                       "firewall",
@@ -226,7 +226,7 @@
                     "open_issues": 82,
                     "owner": "Asuswrt-Merlin",
                     "repo": "asuswrt-merlin.legacy",
-                    "stars": 6745,
+                    "stars": 6744,
                     "topics": [
                       "asus-routers",
                       "asuswrt-merlin",
@@ -251,7 +251,7 @@
                     "open_issues": 1,
                     "owner": "Entware",
                     "repo": "Entware",
-                    "stars": 2812,
+                    "stars": 2814,
                     "topics": [
                       "buildroot",
                       "entware"
@@ -348,7 +348,7 @@
                 "open_issues": 47,
                 "owner": "drcoms",
                 "repo": "drcom-generic",
-                "stars": 1198,
+                "stars": 1199,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:30:59.574Z"
@@ -432,7 +432,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:02:57.462Z",
+    "last_updated": "2026-12-03T05:20:56.850Z",
     "original_repository_info": {
       "archived": false,
       "description": "家庭网络知识整理",
